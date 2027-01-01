@@ -12,6 +12,11 @@ Android app that shows where the stars are by drawing them over the live camera 
 
 Works offline; the app has no internet permission. Needs Android 11+ and a phone with a compass.
 
+## Install
+
+Download the APK from the [latest release](https://github.com/fredfeldman/NightStars/releases/latest) and open it on
+your phone. Android will ask you to allow installs from your browser or file manager.
+
 ## Build
 
 ```
