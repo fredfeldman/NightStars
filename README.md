@@ -2,6 +2,10 @@
 
 Android app that shows where the stars are by drawing them over the live camera picture.
 
+<img src="docs/screenshot.png" width="300" alt="NightStars with the camera off, facing west: Vega, Hercules, Corona Borealis and Boötes with their names and constellation lines">
+
+*Shown with the camera switched off.*
+
 - About 5,000 naked-eye stars, 88 constellations, the Sun, the Moon and the five bright planets
 - **Tap** anything to identify it; **pinch** to zoom
 - **Find** a star, planet or constellation and follow the arrow to it
